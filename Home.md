@@ -13,6 +13,7 @@ with Löve2D framework
 
 ## Roadmap 
 E- Limit the chooseable colors to only colors in-game
+
 E- add UI that lets you choose the colors
 
 ### Features 
