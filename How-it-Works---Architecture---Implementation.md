@@ -3,7 +3,10 @@
 This uses the **Löve2D (L2d)** framework for graphics and I/O.  
 It is based on the LuaJIT compiler so the underlying language is **Lua 5.1** (current Lua is 5.4) 
 
-By default, the L2d ~engine calls 3 main callback functions, which you can see in the code: 
+When started, the L2d ~engine first calls a file, always named: **main.lua**  
+We just use that as a stub, to call **our main** file:  **DragonPaint.lua**  
+
+By default, L2d calls 3 main callback functions, which you can see in the code: 
 * function **love.load()** -- this is where Love2D does it's FIRST initialization. 
 * function love.update(dt) -- Love2D calls this 60 times per second. (currently NOT used in DragonPaint) 
 * function **love.draw()** -- Love2D calls this 60 times per second. 
