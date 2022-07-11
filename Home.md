@@ -11,8 +11,9 @@ Run in Löve2D.
 Written in Lua  
 with Löve2D framework  
 
-## Roadmap 
+[**How it Works**](https://github.com/Kilozen/DragonPaint_Git_vsCode/wiki/How-it-Works---Architecture---Implementation)  
 
+## Roadmap 
 
 ### Features 
 E- add UI that lets you choose the colors  
