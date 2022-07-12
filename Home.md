@@ -11,7 +11,7 @@ Run in Löve2D.
 Written in Lua  
 with Löve2D framework  
 
-[**How it Works**](https://github.com/Kilozen/DragonPaint_Git_vsCode/wiki/How-it-Works---Architecture---Implementation)  
+[**How it Works**](https://github.com/Kilozen/DragonPaint_Git_vsCode/wiki/How-it-Works----Architecture----Implementation)  
 
 ## Roadmap 
 
