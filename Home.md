@@ -13,11 +13,15 @@ with Löve2D framework
 
 [**How it Works**](https://github.com/Kilozen/DragonPaint_Git_vsCode/wiki/How-it-Works----Architecture----Implementation)  
 
+<br/>
+
 ## Roadmap 
 
 ### Features 
-E- add UI that lets you choose the colors  
-E- Limit the chooseable colors to only colors in-game  
+Add UI that lets you choose the colors  
+Limit the chooseable colors to only colors in-game  
+
+[Dev Roadmap](https://github.com/Kilozen/DragonPaint_Git_vsCode/wiki/Dev-Roadmap)  
 
 
 ### Builds 
