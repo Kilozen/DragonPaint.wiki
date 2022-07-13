@@ -25,8 +25,10 @@ maybe? figure out how to load fancier fonts?
 (maybe make some border art etc?  fancier background? gradient?)  
 
 
-<br/><br/>
+<br/><hr>
+
 ## Lower prio. / Later 
+<details><summary>[Click]</summary>
 
 * create an option to "save" & replay favorites.  
 perhaps "rate" from 0 (ignored), 1 "good/interesting", to 2 "especially good/interesting"  
@@ -36,5 +38,9 @@ save little thumbnail images w/codes?
 alternate 2 'idle' images? (steady breathing, or occational look/blink?)  
 
 * fade to new colors (slightly) slower?
+
+<hr>
+</details><br>
+
 
 <br/>
