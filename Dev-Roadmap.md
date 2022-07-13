@@ -26,7 +26,7 @@ maybe? figure out how to load fancier fonts?
 
 
 <br/><br/>
-## Lower prio. 
+## Lower prio. / Later 
 
 * create an option to "save" & replay favorites.  
 perhaps "rate" from 0 (ignored), 1 "good/interesting", to 2 "especially good/interesting"  
@@ -35,6 +35,6 @@ save little thumbnail images w/codes?
 * maybe "animate" the image a bit? move,rotate,shear? tween? blink?  
 alternate 2 'idle' images? (steady breathing, or occational look/blink?)  
 
-* fade to new colors more (slightly) slower?
+* fade to new colors (slightly) slower?
 
 <br/>
