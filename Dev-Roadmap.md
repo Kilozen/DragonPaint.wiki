@@ -39,8 +39,8 @@ alternate 2 'idle' images? (steady breathing, or occational look/blink?)
 
 * fade to new colors (slightly) slower?
 
+* use a more "optimized" .gif on the itch.io page 
+
 <hr>
 </details><br>
-
-
 <br/>
